@@ -1,0 +1,11 @@
+{
+  "name": "ai-workflow-agent",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "license": "ISC",
+  "packageManager": "pnpm@10.17.1",
+  "devDependencies": {
+    "pnpm": "^10.17.1"
+  }
+}
